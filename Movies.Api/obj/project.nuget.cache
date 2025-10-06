@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "WSEkD+l1JCA=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\DotNET\\Dometrain\\Movies\\Movies.Api\\Movies.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paull\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\paull\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\paull\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

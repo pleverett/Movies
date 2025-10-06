@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "GwW1tPJkOo8=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\DotNET\\Dometrain\\Movies\\Movies.Application\\Movies.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paull\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
